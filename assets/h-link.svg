@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 28" width="84" height="28" role="img">
+  <title>LINK</title>
+  <rect width="84" height="28" fill="#0C3144"/>
+  <rect x="1" y="1" width="82" height="26" fill="none" stroke="#1C6A72" stroke-width="2"/>
+  <path d="M24 18L12 18L12 4L16 4L16 16L24 16L24 18Z" fill="#C8FFF4"/><path d="M40 18L28 18L28 16L32 16L32 6L28 6L28 4L40 4L40 6L36 6L36 16L40 16L40 18Z" fill="#C8FFF4"/><path d="M46 18L42 18L42 4L46 4L46 6L48 6L48 8L50 8L50 10L52 10L52 4L56 4L56 18L52 18L52 14L50 14L50 12L48 12L48 10L46 10L46 18Z" fill="#C8FFF4"/><path d="M62 18L58 18L58 4L62 4L62 10L64 10L64 8L66 8L66 6L68 6L68 4L72 4L72 6L70 6L70 8L68 8L68 10L66 10L66 12L68 12L68 14L70 14L70 16L72 16L72 18L66 18L66 16L64 16L64 14L62 14L62 18Z" fill="#C8FFF4"/>
+</svg>
